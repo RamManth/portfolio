@@ -6,9 +6,9 @@ const PROFILE_CONFIG = {
   // Personal & contact details for Ram Manthanwar
   name: "Ram Manthanwar",
   handle: "@randm_aces_memory",
-  role: "Thumbnail, UI/UX & Social Designer",
+  role: "Social Posts, Thumbnails & Websites",
   location: "Remote Worldwide • Available",
-  experience: "Thumbnails, UI/UX & Live Web",
+  experience: "Social Posts, Thumbnails & Websites",
   email: "ram.manthanwar@gmail.com",
   instagram: "@randm_aces_memory",
   instagramUrl: "https://www.instagram.com/randm_aces_memory/",
