@@ -436,48 +436,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
-  margin-bottom: 2.3rem;
-}
-
-.hero-metrics {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1px;
-  padding: 0;
-  background: var(--border-ink);
-  border: 2px solid var(--sumi);
-  box-shadow: var(--shadow-print-sm);
-  width: 100%;
-  max-width: 650px;
-}
-
-.metric-item {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 0.92rem 0.82rem;
-  background: var(--washi-card);
-  min-width: 0;
-}
-
-.metric-num {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.6rem;
-  line-height: 1;
-  margin-bottom: 0.22rem;
-  color: var(--indigo);
-}
-
-.metric-label {
-  font-size: 0.75rem;
-  line-height: 1.25;
-  color: var(--sumi-soft);
-  font-weight: 600;
-}
-
-.metric-divider {
-  display: none;
+  margin-bottom: 0;
 }
 
 /* Portrait Woodblock Cartouche */
@@ -4016,7 +3975,7 @@ html.js-scroll .is-tab-entering {
 
   .hero-actions {
     gap: 0.65rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 0;
   }
 
   .hero-actions .btn {
@@ -4024,38 +3983,6 @@ html.js-scroll .is-tab-entering {
     min-height: 44px;
     padding: 0.72rem 0.95rem;
     font-size: 0.88rem;
-  }
-
-  .hero-metrics {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1px;
-    padding: 0;
-    background: var(--border-ink);
-    text-align: center;
-    box-shadow: 3px 3px 0 var(--sumi);
-  }
-
-  .metric-item {
-    background: var(--washi-card);
-    padding: 0.75rem 0.58rem;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .metric-num {
-    font-size: 1.32rem;
-    margin-bottom: 0.14rem;
-  }
-
-  .metric-label {
-    font-size: 0.69rem;
-    line-height: 1.24;
-  }
-
-  .metric-divider {
-    display: none;
   }
 
   .woodblock-cartouche {
