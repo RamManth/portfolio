@@ -440,40 +440,44 @@ body {
 }
 
 .hero-metrics {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1.5rem;
-  padding: 1rem 1.25rem;
-  background: var(--washi-card);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  padding: 0;
+  background: var(--border-ink);
   border: 2px solid var(--sumi);
   box-shadow: var(--shadow-print-sm);
-  width: fit-content;
+  width: 100%;
+  max-width: 650px;
 }
 
 .metric-item {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  padding: 0.92rem 0.82rem;
+  background: var(--washi-card);
+  min-width: 0;
 }
 
 .metric-num {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.65rem;
+  font-size: 1.6rem;
   line-height: 1;
+  margin-bottom: 0.22rem;
   color: var(--indigo);
 }
 
 .metric-label {
-  font-size: 0.78rem;
+  font-size: 0.75rem;
+  line-height: 1.25;
   color: var(--sumi-soft);
   font-weight: 600;
 }
 
 .metric-divider {
-  width: 1px;
-  height: 32px;
-  background: var(--border-ink);
+  display: none;
 }
 
 /* Portrait Woodblock Cartouche */
